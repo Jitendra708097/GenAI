@@ -7,5 +7,5 @@ const model = new ChatGoogleGenerativeAI({
   apiKey:process.env.GEMINI_API_KEY
 });
 
-const response = await model.invoke("What is My name?");
+const response = await model.invoke("From Today going to start my GenAI journey with langchain framework so write content for readMe file");
 console.log(response.content);
